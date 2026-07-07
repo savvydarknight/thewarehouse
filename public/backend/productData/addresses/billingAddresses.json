@@ -1,0 +1,117 @@
+{
+  "billingAddresses": [
+    {
+      "userId": 1001,
+      "username": "alex_m",
+      "addresses": [
+        {
+          "billingId": "B-001",
+          "fullName": "Alex Morgan",
+          "companyName": "TechCorp GmbH",
+          "taxId": "DE123456789",
+          "phoneNumber": "+49 176 3456789",
+          "email": "alex.morgan@techcorp.de",
+          "addressLine1": "21 Hauptstraße",
+          "addressLine2": "Apartment 5B",
+          "city": "Berlin",
+          "state": "Berlin",
+          "postalCode": "10117",
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "EU-Central",
+          "isDefault": true,
+          "isBusinessAccount": true,
+          "paymentMethodsLinked": [
+            {
+              "methodId": "PM-5001",
+              "type": "Credit Card",
+              "cardType": "VISA",
+              "last4": "2389",
+              "expiry": "08/28",
+              "billingVerified": true
+            },
+            {
+              "methodId": "PM-5002",
+              "type": "PayPal",
+              "email": "alex.m@paypal.com",
+              "billingVerified": true
+            }
+          ],
+          "billingHistory": [
+            {
+              "orderId": "ORD-88323",
+              "amountCharged": 249.99,
+              "currency": "EUR",
+              "paymentMethod": "VISA",
+              "billedAt": "2025-09-24T15:15:00Z"
+            },
+            {
+              "orderId": "ORD-89001",
+              "amountCharged": 1349.00,
+              "currency": "EUR",
+              "paymentMethod": "PayPal",
+              "billedAt": "2025-10-10T10:42:00Z"
+            }
+          ],
+          "addressAddedOn": "2024-08-12T11:30:00Z",
+          "lastUsed": "2025-10-10T10:42:00Z",
+          "lastUpdated": "2025-10-17T08:40:00Z",
+          "active": true
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "username": "bella_c",
+      "addresses": [
+        {
+          "billingId": "B-201",
+          "fullName": "Bella Cruz",
+          "companyName": null,
+          "taxId": null,
+          "phoneNumber": "+1 415 782 9912",
+          "email": "bella.cruz@email.com",
+          "addressLine1": "PO Box 674",
+          "addressLine2": "",
+          "city": "San Francisco",
+          "state": "California",
+          "postalCode": "94103",
+          "country": "USA",
+          "countryCode": "US",
+          "region": "NA-West",
+          "isDefault": true,
+          "isBusinessAccount": false,
+          "paymentMethodsLinked": [
+            {
+              "methodId": "PM-7001",
+              "type": "Debit Card",
+              "cardType": "MasterCard",
+              "last4": "4458",
+              "expiry": "11/27",
+              "billingVerified": true
+            }
+          ],
+          "billingHistory": [
+            {
+              "orderId": "ORD-99124",
+              "amountCharged": 89.99,
+              "currency": "USD",
+              "paymentMethod": "MasterCard",
+              "billedAt": "2025-10-15T12:22:00Z"
+            }
+          ],
+          "addressAddedOn": "2024-12-12T09:40:00Z",
+          "lastUsed": "2025-10-15T12:22:00Z",
+          "lastUpdated": "2025-10-17T07:38:00Z",
+          "active": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "totalUsers": 2,
+    "totalBillingAddresses": 2,
+    "schemaVersion": "1.1.0",
+    "lastUpdated": "2025-10-17T09:05:00Z"
+  }
+}

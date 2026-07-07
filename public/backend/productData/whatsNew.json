@@ -1,0 +1,79 @@
+
+   {
+    "meta": {
+    "sectionTitle": "see what's new"
+    },
+    
+    "products": [
+    {
+      "id": 1,
+      "title": "Samsung Galaxy A16 5G",
+      "price": 299,
+      "img": "https://images.samsung.com/is/image/samsung/p6pim/ie/sm-a166bzkdeub/gallery/ie-galaxy-a16-5g-sm-a166-sm-a166bzkdeub-543998427?$684_547_PNG$",
+      "link": "/products/samsung/galaxy-a16-5g"
+    },
+    {
+      "id": 2,
+      "title": "Vivo X200",
+      "price": 899,
+      "img": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1731293786306/b9492bb0c7a9d646007d909652af03bc.png",
+      "link": "/products/vivo/x200-ultra"
+    },
+    {
+      "id": 3,
+      "title": "Samsung Galaxy S25",
+      "price": 1099,
+      "img": "https://www.phoneplacekenya.com/wp-content/uploads/2024/04/Samsung-Galaxy-S25.jpg",
+      "link": "/products/samsung/galaxy-s25"
+    },
+    {
+      "id": 4,
+      "title": "Google Pixel 10",
+      "price": 999,
+      "img": "https://www.phoneplacekenya.com/wp-content/uploads/2025/07/Google-Pixel-10-c.jpg",
+      "link": "/products/google/pixel-10"
+    },
+    {
+      "id": 5,
+      "title": "Apple iPhone 17",
+      "price": 1199,
+      "img": "https://target.scene7.com/is/image/Target/GUEST_776bee99-63a1-4448-8894-a7b7a9356f2f?wid=300&hei=300&fmt=pjpeg",
+      "link": "/products/apple/iphone-17"
+    },
+    {
+      "id": 6,
+      "title": "Tecno Camon 40",
+      "price": 399.99,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlcWEaEihSl5hO-MY88tnFtV8-y6PeuoD9FZ3uLwg_xQZsQ0hXaF-eb-Jhr9XvY2D9wE8&usqp=CAU",
+      "link": "/products/tecno/camon-40"
+    },
+    {
+      "id": 7,
+      "title": "Asus Zenfone 12 Ultra",
+      "price": 799,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJonL0VnHA3zbfUydEK1MUzzoaPEKciQbb-g&s",
+      "link": "/products/asus/zenfone-12-ultra"
+    },
+    {
+      "id": 8,
+      "title": "OnePlus 14",
+      "price": 899,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROZ4PPlKKuFn4JBMkf8NGFC0xzsfX1YYIDLw&s",
+      "link": "/products/oneplus/14"
+    },
+    {
+      "id": 9,
+      "title": "Tecno Phantom V Fold 2",
+      "price": 1299,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3tIQuSq5dPf-ZjiaQ-lVbSgGEXiYk6u_z-g&s",
+      "link": "/products/tecno/phantom-v-fold-2"
+    },
+    {
+      "id": 10,
+      "title": "Huawei Pura 80 ultra",
+      "price": 999.59,
+      "img": "https://media.extra.com/s/aurora/100364484_800/HUAWEI-Pura-70%2C-256GB%2C-White?locale=en-GB,en-*,*",
+      "link": "/products/huawei/pura-70"
+    }
+  ]
+}

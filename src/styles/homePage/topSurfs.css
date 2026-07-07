@@ -1,0 +1,35 @@
+.ts-01 img {
+  transition: filter 0.2s ease;
+}
+
+.ts-wrapper:hover img {
+  filter: brightness(0.95);
+}
+
+.ts-02 {
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.ts-02::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  opacity: 0;
+  height: 2px !important;
+  background-color: #444;
+  transition: opacity 0.05s ease;
+}
+
+.ts-wrapper:hover .ts-02::after {
+  opacity: 1;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .ts-cont {
+    overflow-x: scroll;
+    row-gap: 20px;
+  }
+}

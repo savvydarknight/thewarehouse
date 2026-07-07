@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Electronics",
+    "slug": "electronics",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MXx8ZWNob25pY3N8ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 2,
+    "name": "Computers & Laptops",
+    "slug": "computers-laptops",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1517430816045-df4b7de01c66?ixid=MnwxMjA3fDB8MHxzZWFyY2h8NHx8bHVwdG9wfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 3,
+    "name": "Mobile Phones & Accessories",
+    "slug": "mobile-phones-accessories",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8bW9iaWxlJTIwcGhvbmVzfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 4,
+    "name": "Home Appliances",
+    "slug": "home-appliances",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1586201375761-83865001e2d7?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8aG9tZSAlMjBh cHBsaWFuY2VzfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 5,
+    "name": "TV & Audio",
+    "slug": "tv-audio",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1580894894514-9a0be12e9df2?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8dHYlMjBlbGVjdHJvbmljc3xlbnwwfHwwfA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 6,
+    "name": "Fashion – Men",
+    "slug": "fashion-men",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1521335629791-ce4aec67ddaf?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8bWVucyUyMGZhc2hpb258ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 7,
+    "name": "Fashion – Women",
+    "slug": "fashion-women",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1495121605193-b116b5b09a9c?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8d2FtZW4lMjBmYXNoaW9ufGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 8,
+    "name": "Shoes & Footwear",
+    "slug": "shoes-footwear",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8c2hvZXMlMjBmb290d2VhcnxlbnwwfHwwfA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 9,
+    "name": "Beauty & Personal Care",
+    "slug": "beauty-personal-care",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1499714608240-22fc6ad53fb2?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8YmVhdXR5JTIwcGVyc29uYWwlMjBjYXJlfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 10,
+    "name": "Health & Wellness",
+    "slug": "health-wellness",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8aGVhbHRoJTIwd2VsbG5lc3N8ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 11,
+    "name": "Sports & Outdoors",
+    "slug": "sports-outdoors",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1521412644187-c49fa049e84d?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8c3BvcnRzJTIwb3V0ZG9vcnN8ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 12,
+    "name": "Toys & Games",
+    "slug": "toys-games",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1527251742771-4ded0ef6d8a7?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8dG95cyUyMGdhbWVzfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 13,
+    "name": "Kids & Baby",
+    "slug": "kids-baby",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1561484935-0d0bbf3d0d59?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8a2lkcyUyMGJhYnl8ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 14,
+    "name": "Home & Living",
+    "slug": "home-living",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8aG9tZSUyMGxpdmluZ3xlbnwwfHwwfA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 15,
+    "name": "Furniture",
+    "slug": "furniture",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1505691723518-22fb0e9e9e38?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8ZnVybml0dXJl|ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 16,
+    "name": "Garden & Outdoor Living",
+    "slug": "garden-outdoor-living",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8Z2FyZGVuJTIwb3V0ZG9vciUyMGxpdmV8ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 17,
+    "name": "Automotive & Motorcycle",
+    "slug": "automotive-motorcycle",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8YXV0b21vdGl2ZSUyMG1vdG9yY3ljbGV8ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 18,
+    "name": "Books, Music & Media",
+    "slug": "books-music-media",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8Ym9va3MlMjBtdXNpYyUyMG1lZGlhfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 19,
+    "name": "Pets & Pet Supplies",
+    "slug": "pets-pet-supplies",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1517849845537-4d257902454a?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8cGV0c3xlbnwwfHwwfA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 20,
+    "name": "Office Supplies",
+    "slug": "office-supplies",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1524736064972-1c461c6cff74?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8b2ZmaWNlJTIwc3VwcGxpZXN8ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  }
+]

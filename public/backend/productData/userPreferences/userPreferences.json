@@ -1,0 +1,107 @@
+{
+  "userPreferences": [
+    {
+      "userId": 1001,
+      "username": "alex_m",
+      "language": "en",
+      "currency": "EUR",
+      "theme": "dark",
+      "notifications": {
+        "email": true,
+        "sms": false,
+        "push": true
+      },
+      "preferredCategories": [
+        "Electronics",
+        "Computers",
+        "Gaming",
+        "Home Appliances"
+      ],
+      "preferredBrands": [
+        "Apple",
+        "Sony",
+        "Samsung",
+        "Logitech"
+      ],
+      "recentlyInteractedTags": [
+        "wireless",
+        "4k",
+        "smart",
+        "discount"
+      ],
+      "priceRangePreference": {
+        "min": 50,
+        "max": 2000
+      },
+      "viewSettings": {
+        "itemsPerPage": 24,
+        "gridView": true,
+        "sortBy": "popularity"
+      },
+      "searchSettings": {
+        "showRecentSearches": true,
+        "personalizedSuggestions": true,
+        "voiceSearchEnabled": false
+      },
+      "privacy": {
+        "dataSharing": false,
+        "personalizedAds": true,
+        "trackingConsent": true
+      },
+      "lastUpdated": "2025-10-17T09:10:00Z"
+    },
+    {
+      "userId": 1002,
+      "username": "bella_c",
+      "language": "en",
+      "currency": "USD",
+      "theme": "light",
+      "notifications": {
+        "email": true,
+        "sms": true,
+        "push": false
+      },
+      "preferredCategories": [
+        "Beauty",
+        "Fashion",
+        "Home Decor"
+      ],
+      "preferredBrands": [
+        "Dyson",
+        "The Ordinary",
+        "Nike"
+      ],
+      "recentlyInteractedTags": [
+        "makeup",
+        "skincare",
+        "haircare",
+        "gift"
+      ],
+      "priceRangePreference": {
+        "min": 10,
+        "max": 300
+      },
+      "viewSettings": {
+        "itemsPerPage": 36,
+        "gridView": false,
+        "sortBy": "latest"
+      },
+      "searchSettings": {
+        "showRecentSearches": true,
+        "personalizedSuggestions": true,
+        "voiceSearchEnabled": true
+      },
+      "privacy": {
+        "dataSharing": true,
+        "personalizedAds": true,
+        "trackingConsent": true
+      },
+      "lastUpdated": "2025-10-17T09:15:00Z"
+    }
+  ],
+  "meta": {
+    "totalUsers": 2,
+    "lastUpdated": "2025-10-17T09:20:00Z",
+    "dataVersion": "1.0.0"
+  }
+}

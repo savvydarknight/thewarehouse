@@ -1,0 +1,55 @@
+/* === SCROLLBAR STYLING === */
+
+/* Desktop only */
+@media (min-width: 769px) {
+  .scrollbar-row::-webkit-scrollbar {
+    max-height: 6px;
+  }
+}
+
+@media (max-width: 768px) {
+  .scrollbar-row::-webkit-scrollbar {
+    max-height: 0px;
+  }
+}
+
+/* Base state: hidden */
+.scrollbar-row::-webkit-scrollbar {
+  background: transparent;
+}
+
+/* Thumb base */
+.scrollbar-row::-webkit-scrollbar-thumb {
+  background: rgb(170, 170, 170);
+  border-radius: 8px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Track base */
+.scrollbar-row::-webkit-scrollbar-track {
+  background: transparent;
+  pointer-events: none;
+  border-radius: 8px;
+}
+
+/* === When toggled by JS === */
+/* Thumb visible */
+.show-scrollbar::-webkit-scrollbar-thumb {
+  background: #999;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Thumb hover (snappy feedback) */
+.show-scrollbar.scrollbar-row::-webkit-scrollbar-thumb:hover {
+  background: #777;
+  cursor: pointer;
+}
+
+/* No buttons */
+.scrollbar-row::-webkit-scrollbar-button {
+  display: none;
+}

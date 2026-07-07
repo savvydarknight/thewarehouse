@@ -1,0 +1,56 @@
+/* --------------WHAT'S NEW-------------- */
+/* Container for the whole fucking section */
+
+/* lazy loading */
+.item-whats-new-img-container {
+  background: #f2f2f2;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.item-explore .image-container {
+  background: none;
+}
+
+/* Image styling */
+.lazy-image {
+  opacity: 0;
+  top: 0;
+  left: 0;
+  transition: opacity 0.5s ease-in;
+}
+
+.lazy-image[src] {
+  opacity: 1; /* ✅ visible once real src is applied */
+}
+
+.item-whats-new a img {
+  object-fit: cover;
+}
+
+/* Product name */
+.product-new-name a {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 220px;
+  vertical-align: middle;
+  font-weight: 400;
+  color: #333;
+  font-size: var(--text-sm);
+  text-transform: capitalize;
+  transition: color 0.3s ease;
+}
+
+.product-new-price {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 220px;
+  vertical-align: middle;
+  font-weight: 400;
+  color: #444;
+  text-transform: capitalize;
+}

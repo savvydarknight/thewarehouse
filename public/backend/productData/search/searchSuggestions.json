@@ -1,0 +1,232 @@
+{
+  "searchSuggestions": [
+    {
+      "id": 1,
+      "keyword": "wireless earbuds",
+      "searchVolume": 18423,
+      "category": "Electronics",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp0UdUJ-VbU1QWPcxf_YNzoaWvpQnlphfWHQ&s",
+      "link": "/search?q=wireless+earbuds",
+      "trend": "rising",
+      "popularityScore": 97,
+      "related": ["noise cancelling", "bluetooth 5.3", "gaming earbuds"]
+    },
+    {
+      "id": 2,
+      "keyword": "gaming laptop",
+      "searchVolume": 16104,
+      "category": "Computers",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPdvqVb-TANWV2NH0jMhhGfEt_XolNB8DgOg&s",
+      "link": "/search?q=gaming+laptop",
+      "trend": "hot",
+      "badge": "HOT",
+      "popularityScore": 99,
+      "related": ["rtx 4080", "cooling", "16gb ram"]
+    },
+    {
+      "id": 3,
+      "keyword": "halloween decorations",
+      "searchVolume": 14550,
+      "category": "Seasonal",
+      "image": "https://target.scene7.com/is/image/Target/GUEST_90b31c31-dc4a-433e-82e3-45345c96e852?wid=300&hei=300&fmt=pjpeg",
+      "link": "/search?q=halloween+decorations",
+      "trend": "spiking",
+      "badge": "TRENDING",
+      "popularityScore": 96,
+      "related": ["pumpkin lights", "ghost props", "outdoor halloween"]
+    },
+    {
+      "id": 4,
+      "keyword": "women's handbags",
+      "searchVolume": 13890,
+      "category": "Fashion",
+      "image": "https://img.kwcdn.com/product/fancy/5a19d541-d9bd-4fe2-84c8-de2c4ba13f2a.jpg?imageView2/2/w/500/q/60/format/webp",
+      "link": "/search?q=womens+handbags",
+      "trend": "steady",
+      "popularityScore": 91,
+      "related": ["leather", "crossbody", "designer"]
+    },
+    {
+      "id": 5,
+      "keyword": "mechanical keyboard",
+      "searchVolume": 12844,
+      "category": "Accessories",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT31Nkz6AHD5Wv6ncHsBXqgG3FnwFX1efSHqg&s",
+      "link": "/search?q=mechanical+keyboard",
+      "trend": "rising",
+      "popularityScore": 93,
+      "related": ["rgb keyboard", "blue switches", "wireless keyboard"]
+    },
+    {
+      "id": 6,
+      "keyword": "air fryer",
+      "searchVolume": 12512,
+      "category": "Home Appliances",
+      "image": "https://www.wonderchef.com/cdn/shop/files/Image-1_f1f90c1c-06f1-413d-8ff6-1da7de0fff8c.jpg?v=1757414567&width=600",
+      "link": "/search?q=air+fryer",
+      "trend": "steady",
+      "popularityScore": 89,
+      "related": ["instant pot", "oil-free fryer", "kitchen deals"]
+    },
+    {
+      "id": 7,
+      "keyword": "iphone 17 pro max case",
+      "searchVolume": 12210,
+      "category": "Mobile Accessories",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFhwZbkOAeCzwfUmPPnl17ZQbKlxYzvDRZIw&s",
+      "link": "/search?q=iphone+16+pro+max+case",
+      "trend": "rising",
+      "badge": "HOT",
+      "popularityScore": 95,
+      "related": ["magSafe case", "clear case", "silicone"]
+    },
+    {
+      "id": 8,
+      "keyword": "men's sneakers",
+      "searchVolume": 11877,
+      "category": "Footwear",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-aqY7gdIPpJr_bJHfc0-Rry_ZDMfI3EdqA&s",
+      "link": "/search?q=mens+sneakers",
+      "trend": "steady",
+      "popularityScore": 90,
+      "related": ["running shoes", "adidas", "nike air"]
+    },
+    {
+      "id": 9,
+      "keyword": "smartwatch",
+      "searchVolume": 11456,
+      "category": "Wearables",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu3NkQv_rM0c30aoPAJnYaCbIjM8-LTLFrHg&s",
+      "link": "/search?q=smartwatch",
+      "trend": "hot",
+      "popularityScore": 94,
+      "related": ["apple watch", "fitness tracker", "samsung galaxy watch"]
+    },
+    {
+      "id": 10,
+      "keyword": "perfume for women",
+      "searchVolume": 10903,
+      "category": "Beauty",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScjAw-bbKyTzM7uE4OVFaSLNCZZBc0r6rgIQ&s",
+      "link": "/search?q=perfume+for+women",
+      "trend": "steady",
+      "popularityScore": 87,
+      "related": ["floral", "luxury fragrance", "gift set"]
+    },
+    {
+      "id": 11,
+      "keyword": "winter jackets",
+      "searchVolume": 10221,
+      "category": "Fashion",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfq-UQcluFWyeY7iZdXuCPtdCxLx39blQocA&s",
+      "link": "/search?q=winter+jackets",
+      "trend": "rising",
+      "popularityScore": 91,
+      "related": ["puffer jacket", "hooded coat", "thermal wear"]
+    },
+    {
+      "id": 12,
+      "keyword": "ps5 controller",
+      "searchVolume": 9930,
+      "category": "Gaming",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlWDHQCm3-0yUDxh6jKL0w7bTnrki_7SXEuQ&s",
+      "link": "/search?q=ps5+controller",
+      "trend": "steady",
+      "popularityScore": 89,
+      "related": ["dualSense", "charging dock", "gaming accessories"]
+    },
+    {
+      "id": 13,
+      "keyword": "office chair ergonomic",
+      "searchVolume": 9422,
+      "category": "Furniture",
+      "image": "https://furniturechoicekenya.com/wp-content/uploads/2023/12/WhatsApp-Image-2023-03-17-at-10.26.14-AM-1.jpeg",
+      "link": "/search?q=office+chair+ergonomic",
+      "trend": "rising",
+      "popularityScore": 88,
+      "related": ["mesh chair", "adjustable", "lumbar support"]
+    },
+    {
+      "id": 14,
+      "keyword": "wireless charger",
+      "searchVolume": 9111,
+      "category": "Accessories",
+      "image": "https://images.mobilefun.co.uk/graphics/450pixelp/94937.jpg",
+      "link": "/search?q=wireless+charger",
+      "trend": "steady",
+      "popularityScore": 86,
+      "related": ["magSafe charger", "3-in-1", "fast charging pad"]
+    },
+    {
+      "id": 15,
+      "keyword": "cozy blankets",
+      "searchVolume": 8750,
+      "category": "Home & Living",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQukKUm7bVo1nA3jdAdgCkGdJxd9ajT-6EnPw&s",
+      "link": "/search?q=cozy+blankets",
+      "trend": "rising",
+      "popularityScore": 84,
+      "related": ["weighted blanket", "fleece", "winter bedding"]
+    },
+    {
+      "id": 16,
+      "keyword": "lego sets",
+      "searchVolume": 8410,
+      "category": "Toys",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr6SgPPFmpuN7vkjBEZSxYaiVm5IBK1ezIgw&s",
+      "link": "/search?q=lego+sets",
+      "trend": "spiking",
+      "popularityScore": 93,
+      "related": ["star wars lego", "technic", "lego city"]
+    },
+    {
+      "id": 17,
+      "keyword": "makeup brush set",
+      "searchVolume": 7999,
+      "category": "Beauty",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyIRmjSDm-Y3S1qUYy7sEIx2ce9vH0ax_sZA&s",
+      "link": "/search?q=makeup+brush+set",
+      "trend": "steady",
+      "popularityScore": 83,
+      "related": ["foundation brush", "eye shadow brush", "vegan brush set"]
+    },
+    {
+      "id": 18,
+      "keyword": "fragrance for men",
+      "searchVolume": 7742,
+      "category": "Beauty",
+      "image": "https://res.cloudinary.com/dioovnmjd/image/upload/v1719560574/products/667e697d28078cbb202c95b3.webp",
+      "link": "/search?q=fragrance+for+men",
+      "trend": "steady",
+      "popularityScore": 85,
+      "related": ["woody", "cologne", "gift sets"]
+    },
+    {
+      "id": 19,
+      "keyword": "kitchen organizer",
+      "searchVolume": 7520,
+      "category": "Home & Kitchen",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsucnS9KIXxHPZBT3M8GoLClI9lsgxaG83_Q&s",
+      "link": "/search?q=kitchen+organizer",
+      "trend": "rising",
+      "popularityScore": 82,
+      "related": ["drawer organizer", "pantry storage", "counter rack"]
+    },
+    {
+      "id": 20,
+      "keyword": "electric scooter",
+      "searchVolume": 7260,
+      "category": "Mobility",
+      "image": "https://www.xiaomihomekenya.co.ke/cdn/shop/files/NjfjQN3YiBCJMjuKXEh.jpg?v=1725460971&width=1445",
+      "link": "/search?q=electric+scooter",
+      "trend": "rising",
+      "popularityScore": 90,
+      "related": ["urban mobility", "foldable", "battery scooter"]
+    }
+  ],
+  "meta": {
+    "totalSuggestions": 20,
+    "lastUpdated": "2025-10-17T09:10:00Z",
+    "dataVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "userId": 1001,
+      "username": "alex_m",
+      "recentSearches": [
+        {
+          "query": "wireless headphones",
+          "searchCount": 5,
+          "lastSearched": "2025-10-17T08:32:00Z",
+          "category": "Electronics",
+          "device": "mobile",
+          "trending": true
+        },
+        {
+          "query": "smartwatch",
+          "searchCount": 3,
+          "lastSearched": "2025-10-16T21:48:00Z",
+          "category": "Wearables",
+          "device": "desktop",
+          "trending": false
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "username": "bella_c",
+      "recentSearches": [
+        {
+          "query": "makeup kit",
+          "searchCount": 7,
+          "lastSearched": "2025-10-17T09:10:00Z",
+          "category": "Beauty",
+          "device": "mobile",
+          "trending": true
+        },
+        {
+          "query": "halloween costumes",
+          "searchCount": 12,
+          "lastSearched": "2025-10-17T09:45:00Z",
+          "category": "Seasonal",
+          "device": "desktop",
+          "trending": true
+        },
+        {
+          "query": "hair dryer",
+          "searchCount": 2,
+          "lastSearched": "2025-10-16T23:05:00Z",
+          "category": "Personal Care",
+          "device": "mobile",
+          "trending": false
+        }
+      ]
+    },
+    {
+      "userId": 1003,
+      "username": "leo_t",
+      "recentSearches": [
+        {
+          "query": "gaming laptop",
+          "searchCount": 8,
+          "lastSearched": "2025-10-17T09:59:00Z",
+          "category": "Computers",
+          "device": "desktop",
+          "trending": true
+        },
+        {
+          "query": "mechanical keyboard",
+          "searchCount": 4,
+          "lastSearched": "2025-10-17T07:28:00Z",
+          "category": "Accessories",
+          "device": "mobile",
+          "trending": false
+        }
+      ]
+    },
+    {
+      "userId": 1004,
+      "username": "sophia_r",
+      "recentSearches": [
+        {
+          "query": "organic coffee beans",
+          "searchCount": 6,
+          "lastSearched": "2025-10-17T08:55:00Z",
+          "category": "Groceries",
+          "device": "desktop",
+          "trending": false
+        },
+        {
+          "query": "coffee maker",
+          "searchCount": 3,
+          "lastSearched": "2025-10-17T07:41:00Z",
+          "category": "Home Appliances",
+          "device": "mobile",
+          "trending": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "totalUsers": 4,
+    "totalSearchEntries": 9,
+    "lastUpdated": "2025-10-17T10:10:00Z",
+    "dataVersion": "1.0.1"
+  }
+}

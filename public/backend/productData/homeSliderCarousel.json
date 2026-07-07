@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "headline": "Discover Your Fall Style",
+    "subtext": "Shop trending fashion for the season.",
+    "img": "https://akns-images.eonline.com/eol_images/Entire_Site/2024818/rs_1024x759-240918110400-Fall_Target_Clothes_That_Look_Expensive__.jpg?fit=around%7C1024:759&output-quality=90&crop=1024:759;center,top",
+    "ctas": [
+      { "label": "Shop Now", "link": "#" },
+      { "label": "Explore Deals", "link": "#" }
+    ]
+  },
+  {
+    "id": 2,
+    "headline": "Tech for Less",
+    "subtext": "Smart gadgets under $50 — deals you can’t miss.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDjrwcv-PxCDRBF2vpxPfJyW7I-aLhAQdeNQ&s",
+    "ctas": [
+      { "label": "Explore Tech", "link": "#" },
+      { "label": "View Sale", "link": "#" }
+    ]
+  },
+  {
+    "id": 3,
+    "headline": "Home Essentials",
+    "subtext": "Upgrade your comfort space with exclusive discounts.",
+    "img": "https://powerhouseexpress.com.pk/cdn/shop/collections/bath-essentials.webp?v=1745922223",
+    "ctas": [
+      { "label": "Shop Home", "link": "#" },
+      { "label": "View Offers", "link": "#" }
+    ]
+  },
+  {
+    "id": 4,
+    "headline": "Stay Fit, Stay Sharp",
+    "subtext": "Gear up for your fitness journey with 40% off.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNxqiKwr5_7qv_IeouteV-jK3mUFQJi0KTiw&s",
+    "ctas": [
+      { "label": "Shop Fitness", "link": "#" },
+      { "label": "See Gear", "link": "#" }
+    ]
+  },
+  {
+    "id": 5,
+    "headline": "Luxury You Deserve",
+    "subtext": "Indulge in high-end design and top-tier performance.",
+    "img": "https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI211972069003_alternate10?$plpDeskRF$",
+    "ctas": [
+      { "label": "View Collection", "link": "#" },
+      { "label": "Learn More", "link": "#" }
+    ]
+  }
+]

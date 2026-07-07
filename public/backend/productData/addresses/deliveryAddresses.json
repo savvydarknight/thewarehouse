@@ -1,0 +1,130 @@
+{
+  "deliveryAddresses": [
+    {
+      "userId": 1001,
+      "username": "alex_m",
+      "addresses": [
+        {
+          "deliveryId": "D-001",
+          "fullName": "Alex Morgan",
+          "phoneNumber": "+49 176 3456789",
+          "alternatePhone": "+49 176 9876543",
+          "addressLine1": "21 Hauptstraße",
+          "addressLine2": "Apartment 5B",
+          "landmark": "Near Alexanderplatz",
+          "city": "Berlin",
+          "state": "Berlin",
+          "postalCode": "10117",
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "EU-Central",
+          "isDefault": true,
+          "isBusinessAddress": false,
+          "addressLabel": "Home",
+          "deliveryNotes": "Leave with doorman or at front desk",
+          "preferredDeliveryTime": "Evening (18:00 - 21:00)",
+          "geoLocation": {
+            "latitude": 52.520008,
+            "longitude": 13.404954,
+            "accuracy": "high"
+          },
+          "deliveryHistory": [
+            {
+              "orderId": "ORD-88323",
+              "deliveredAt": "2025-09-24T15:12:00Z",
+              "deliveryAgent": "DHL",
+              "status": "delivered"
+            },
+            {
+              "orderId": "ORD-89001",
+              "deliveredAt": "2025-10-10T10:42:00Z",
+              "deliveryAgent": "FedEx",
+              "status": "delivered"
+            }
+          ],
+          "addressAddedOn": "2024-08-12T11:30:00Z",
+          "lastUsed": "2025-10-16T18:45:00Z",
+          "lastUpdated": "2025-10-17T08:40:00Z",
+          "active": true
+        },
+        {
+          "deliveryId": "D-002",
+          "fullName": "Alex Morgan",
+          "phoneNumber": "+49 176 3456789",
+          "addressLine1": "TechCorp GmbH Offices",
+          "addressLine2": "Floor 3, Reception Desk",
+          "city": "Potsdam",
+          "state": "Brandenburg",
+          "postalCode": "14467",
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "EU-Central",
+          "isDefault": false,
+          "isBusinessAddress": true,
+          "addressLabel": "Work",
+          "deliveryNotes": "Deliver to front office security",
+          "preferredDeliveryTime": "Business Hours (9:00 - 17:00)",
+          "geoLocation": {
+            "latitude": 52.396,
+            "longitude": 13.058,
+            "accuracy": "medium"
+          },
+          "deliveryHistory": [],
+          "addressAddedOn": "2024-09-05T09:21:00Z",
+          "lastUsed": "2025-10-01T10:00:00Z",
+          "lastUpdated": "2025-10-01T10:00:00Z",
+          "active": true
+        }
+      ]
+    },
+    {
+      "userId": 1002,
+      "username": "bella_c",
+      "addresses": [
+        {
+          "deliveryId": "D-201",
+          "fullName": "Bella Cruz",
+          "phoneNumber": "+1 415 782 9912",
+          "alternatePhone": "",
+          "addressLine1": "2345 Mission Street",
+          "addressLine2": "Suite 2A",
+          "landmark": "Opposite Mission Cliffs",
+          "city": "San Francisco",
+          "state": "California",
+          "postalCode": "94110",
+          "country": "USA",
+          "countryCode": "US",
+          "region": "NA-West",
+          "isDefault": true,
+          "isBusinessAddress": false,
+          "addressLabel": "Primary Home",
+          "deliveryNotes": "Ring bell twice — blue gate",
+          "preferredDeliveryTime": "Afternoon (13:00 - 16:00)",
+          "geoLocation": {
+            "latitude": 37.759703,
+            "longitude": -122.414227,
+            "accuracy": "high"
+          },
+          "deliveryHistory": [
+            {
+              "orderId": "ORD-99124",
+              "deliveredAt": "2025-10-15T12:20:00Z",
+              "deliveryAgent": "UPS",
+              "status": "delivered"
+            }
+          ],
+          "addressAddedOn": "2024-11-02T15:00:00Z",
+          "lastUsed": "2025-10-17T07:32:00Z",
+          "lastUpdated": "2025-10-17T07:35:00Z",
+          "active": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "totalUsers": 2,
+    "totalDeliveryAddresses": 3,
+    "schemaVersion": "1.1.0",
+    "lastUpdated": "2025-10-17T09:00:00Z"
+  }
+}

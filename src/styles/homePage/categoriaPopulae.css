@@ -1,0 +1,27 @@
+/* Wrapper for popular categories */
+.shop-on-popular-categories-cover {
+  margin: 0 auto;
+}
+
+.image-container {
+  background-color: #f2f2f2;
+}
+
+/* Image styling with smooth scale effect */
+.shop-on-popular-categories-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Category name styling */
+.popular-categories-item p {
+  font-weight: 400;
+  font-size: var(--text-sm);
+  color: #202124;
+}
+
+/* .popular-categories-item:hover p {
+  text-decoration: 1px solid underline;
+}
+ */

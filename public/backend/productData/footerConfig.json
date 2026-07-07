@@ -1,0 +1,52 @@
+{
+  "columns": [
+    {
+      "id": 1,
+      "title": "About Us",
+      "links": [
+        { "href": "#", "label": "Blog" },
+        { "href": "#", "label": "Careers" },
+        { "href": "#", "label": "Policies" },
+        { "href": "#", "label": "Investors" },
+        { "href": "#", "label": "About Cictehro" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Quick Links",
+      "links": [
+        { "href": "#", "label": "Shipping" },
+        { "href": "#", "label": "Warranty" },
+        { "href": "#", "label": "Payments" },
+        { "href": "#", "label": "Privacy notice" },
+        { "href": "#", "label": "Cookie Consent" },
+        { "href": "#", "label": "Report a Product" },
+        { "href": "#", "label": "Share Suggestion" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Help",
+      "links": [
+        { "href": "#", "label": "FAQs" },
+        { "href": "#", "label": "Your Orders" },
+        { "href": "#", "label": "How to shop" },
+        { "href": "#", "label": "Download app" },
+        { "href": "#", "label": "Contacts" },
+        { "href": "#", "label": "Shipping rates" },
+        { "href": "#", "label": "After sales policy" },
+        { "href": "#", "label": "Frequently Asked Questions" }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Make Money on Cictehro",
+      "links": [
+        { "href": "#", "label": "Seller Hub" },
+        { "href": "#", "label": "Cictehro business" },
+        { "href": "#", "label": "Sales Consultant" },
+        { "href": "#", "label": "Sell on cictehro.com" }
+      ]
+    }
+  ]
+}

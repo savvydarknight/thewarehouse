@@ -1,0 +1,75 @@
+
+{
+    "meta": {
+    "sectionTitle": "popular categories"
+    },
+    
+    "sections": [
+    {
+      "id": 1,
+      "title": "Watches",
+      "img": "https://usa.watchpro.com/2020/07/Glash%C3%BCtte-Original_1-39-11-09-81-70_SeaQ_Mood_RGB.jpg",
+      "link": "/categories/watches"
+    },
+    {
+      "id": 2,
+      "title": "Earbuds",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-CxlDj9bt3qGnMmx5xzqsv581GWSd3SYLqg&s",
+      "link": "/categories/earbuds"
+    },
+    {
+      "id": 3,
+      "title": "Laptops",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq-aO2i8OkX6DD3YUpkrg57eRMMYhsJwR9uA&s",
+      "link": "/categories/laptops"
+    },
+    {
+      "id": 4,
+      "title": "Tablets",
+      "img": "https://cdn.thewirecutter.com/wp-content/media/2025/03/BEST-IPAD-2048px-11thgen-pencil.jpg",
+      "link": "/categories/tablets"
+    },
+    {
+      "id": 5,
+      "title": "Desktops",
+      "img": "https://media.cgtrader.com/variants/SYkiKF8gBWMhqGAdbqXLXcQB/78add9c2f02fbd73a43ffb3970be38683c5f15eff6ca849dc78c644f4ff9ce1b/render01-02.webp",
+      "link": "/categories/desktops"
+    },
+    {
+      "id": 6,
+      "title": "Monitors",
+      "img": "https://d2kbvjszk9d5ln.cloudfront.net/yshop/upload/pic/use-computer-monitor-as-TV-20240929110935978.jpg",
+      "link": "/categories/monitors"
+    },
+    {
+      "id": 7,
+      "title": "Headphones",
+      "img": "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Rockerz_650_pp_renders_main_banner.124.png?v=1740735495",
+      "link": "/categories/headphones"
+    },
+    {
+      "id": 8,
+      "title": "Gaming Consoles",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdm_pYdqVGtKGBfKbYjlsJI0Zs1TxkvO9zeFriNiTllyD5UX0B9dyNU6wQvG_f5WjxoLQ&usqp=CAU",
+      "link": "/categories/consoles"
+    },
+    {
+      "id": 9,
+      "title": "Cameras",
+      "img": "https://www.dpreview.com/files/p/articles/6269402639/canon_eosr8.jpeg",
+      "link": "/categories/cameras"
+    },
+    {
+      "id": 10,
+      "title": "Smart Home",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQScfnQ2ccwBlSc8_XoUmyK-9JvwhUqouh7Xw&s",
+      "link": "/categories/smart-home"
+    },
+    {
+      "id": 11,
+      "title": "Drones",
+      "img": "https://flyingmag1.b-cdn.net/wp-content/uploads/sites/2/2025/05/dji-avata-featured.jpg",
+      "link": "/categories/drones"
+    }
+  ]
+}

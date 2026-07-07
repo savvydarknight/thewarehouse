@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Nike",
+    "slug": "nike",
+    "logoUrl": "https://images.unsplash.com/photo-1516747773447-f7adf986906f?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8bmlrZSUyMGxvZ298ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 2,
+    "name": "Adidas",
+    "slug": "adidas",
+    "logoUrl": "https://images.unsplash.com/photo-1599058917218-59cc4b5f6f55?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8YWRpZGFncyUyMGxvZ298ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 3,
+    "name": "Apple",
+    "slug": "apple",
+    "logoUrl": "https://images.unsplash.com/photo-1576402187878-5f07c64f21e4?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8YXBwbGUlMjBsb2dvfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 4,
+    "name": "Samsung",
+    "slug": "samsung",
+    "logoUrl": "https://images.unsplash.com/photo-1592234680688-2094f3854baa?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8c2Ftc3VuZyUyMGxvZ298ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 5,
+    "name": "Sony",
+    "slug": "sony",
+    "logoUrl": "https://images.unsplash.com/photo-1585124176787-c4a3d8f16079?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8c29ueSUyMGxvZ298ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 6,
+    "name": "Canon",
+    "slug": "canon",
+    "logoUrl": "https://images.unsplash.com/photo-1560921381-320f873f0d33?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8Y2Fub24lMjBsb2dvfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 7,
+    "name": "Lego",
+    "slug": "lego",
+    "logoUrl": "https://images.unsplash.com/photo-1587877236408-175726bbec30?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8bGVnbyUyMGxvZ298ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 8,
+    "name": "Under Armour",
+    "slug": "under-armour",
+    "logoUrl": "https://images.unsplash.com/photo-1605296867304-46d5465a13f6?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8dW5kZXIlMjBhdXJtb3VyJTIwbG9nb3xlbnwwfHwwfA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 9,
+    "name": "Puma",
+    "slug": "puma",
+    "logoUrl": "https://images.unsplash.com/photo-1587301994578-dfdd06254556?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8cHVtYSUyMGxvZ298ZW58MHx8MHx8&auto=format&fit=crop&w=400&q=60"
+  },
+  {
+    "id": 10,
+    "name": "HP",
+    "slug": "hp",
+    "logoUrl": "https://images.unsplash.com/photo-1561207810-0e4d0c0fc260?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8aHAlMjBsb2dvfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60"
+  }
+]
