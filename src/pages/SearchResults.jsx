@@ -10,6 +10,7 @@ import {
 import SearchFilters from "../components/search-page-components/SearchFilters";
 import ProductGrid from "../components/search-page-components/ProductGrid";
 import SortDropdown from "../components/search-page-components/SortDropdown";
+import { allProducts } from "../data/allProducts";
 
 const SearchResults = () => {
   const location = useLocation();
@@ -40,43 +41,81 @@ const SearchResults = () => {
     hasPrev: false,
   });
 
-  // Fetch search results with error handling
-  const fetchSearchResults = async (page = 1, append = false) => {
+  // Search/filter/sort the in-repo product data (temporary stand-in for a backend API)
+  const fetchSearchResults = (page = 1, append = false) => {
     if (!query) return;
 
     setLoading(true);
     setError(null);
 
     try {
-      const params = new URLSearchParams({
-        q: query,
-        sort,
-        page: page.toString(),
-        limit: "25",
-        ...filters,
+      const q = query.trim().toLowerCase();
+      const terms = q.split(/\s+/).filter(Boolean);
+
+      let results = allProducts.filter((p) => {
+        const haystack = [
+          p.title,
+          p.brand,
+          p.category,
+          p.description,
+          ...(p.tags || []),
+          ...(p.searchKeywords || []),
+        ]
+          .join(" ")
+          .toLowerCase();
+        return terms.every((term) => haystack.includes(term));
       });
 
-      const response = await fetch(
-        `http://192.168.137.1:5000/api/search/products?${params}`
-        // `https://cictehroreactapp-production.up.railway.app/api/search/products?${params}`
-      );
-
-      if (!response.ok) {
-        throw new Error(
-          `Search failed: ${response.status} ${response.statusText}`
-        );
+      if (filters.category) {
+        results = results.filter((p) => p.category === filters.category);
+      }
+      if (filters.brand) {
+        results = results.filter((p) => p.brand === filters.brand);
+      }
+      if (filters.price_min) {
+        results = results.filter((p) => p.price >= Number(filters.price_min));
+      }
+      if (filters.price_max) {
+        results = results.filter((p) => p.price <= Number(filters.price_max));
+      }
+      if (filters.rating) {
+        results = results.filter((p) => (p.rating || 0) >= Number(filters.rating));
       }
 
-      const data = await response.json();
+      switch (sort) {
+        case "price_asc":
+          results.sort((a, b) => a.price - b.price);
+          break;
+        case "price_desc":
+          results.sort((a, b) => b.price - a.price);
+          break;
+        case "rating":
+          results.sort((a, b) => (b.rating || 0) - (a.rating || 0));
+          break;
+        case "popular":
+          results.sort((a, b) => (b.popularity || 0) - (a.popularity || 0));
+          break;
+        case "name_asc":
+          results.sort((a, b) => a.title.localeCompare(b.title));
+          break;
+        case "name_desc":
+          results.sort((a, b) => b.title.localeCompare(a.title));
+          break;
+        case "newest":
+        default:
+          break; // relevance/newest: keep match order
+      }
+
+      const limit = pagination.limit;
+      const total = results.length;
+      const totalPages = Math.ceil(total / limit) || 0;
+      const pageResults = results.slice((page - 1) * limit, page * limit);
 
       if (append) {
-        setProducts((prev) => [...prev, ...(data.products || [])]);
+        setProducts((prev) => [...prev, ...pageResults]);
       } else {
-        setProducts(data.products || []);
+        setProducts(pageResults);
       }
-
-      const total = data.pagination?.total || 0;
-      const totalPages = Math.ceil(total / pagination.limit);
 
       setTotalResults(total);
       setPagination((prev) => ({
@@ -104,6 +143,7 @@ const SearchResults = () => {
       setLoading(false);
     }
   };
+
 
   // Initial load and when query/filters/sort change
   useEffect(() => {
