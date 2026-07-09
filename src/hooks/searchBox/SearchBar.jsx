@@ -4,6 +4,7 @@ import SearchDropdownContainer from "./SearchDropdownContainer";
 import { BodyScrollLock, useOverlay } from "../../index";
 import "../../styles/homePage/searchBox.css";
 import { useNavigate } from "react-router-dom";
+import { allProducts } from "../../data/allProducts";
 
 const SearchBar = ({ onSearch }) => {
   const [searchValue, setSearchValue] = useState("");
@@ -63,21 +64,22 @@ const SearchBar = ({ onSearch }) => {
     }
   }, [searchValue]);
 
-  const fetchPremiumSuggestions = async (query) => {
+  const fetchPremiumSuggestions = (query) => {
     try {
-      const response = await fetch(
-        `http://192.168.137.1:5000/api/search/suggestions?q=${encodeURIComponent(
-          query
-        )}&limit=6`
-      );
+      const q = query.trim().toLowerCase();
+      const matches = allProducts
+        .filter(
+          (p) =>
+            p.title.toLowerCase().includes(q) ||
+            p.brand.toLowerCase().includes(q) ||
+            (p.searchKeywords || []).some((k) => k.toLowerCase().includes(q))
+        )
+        .slice(0, 6)
+        .map((p) => ({ text: p.title, type: "product" }));
 
-      if (response.ok) {
-        const data = await response.json();
-        setSuggestions(data);
-      }
+      setSuggestions(matches);
     } catch (error) {
       console.error("Premium suggestions error:", error);
-      // Fallback to existing behavior if premium API fails
       setSuggestions([]);
     } finally {
       setIsLoading(false);
